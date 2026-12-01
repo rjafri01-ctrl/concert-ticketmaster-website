@@ -17,5 +17,3 @@ This extends Homework 4's Ticketmaster event search using Django.
 
 ## Notes
 - This is a development project, not a deployed production website. The final project requires deployment, full CRUD, dark mode, and additional reporting.
-- If running on your own Windows computer instead of Replit, set the key in PowerShell for that session using `$env:TICKETMASTER_API_KEY = "your-key-here"` (don't include the key in screenshots or submissions).
-- Write your progress report in your own words, as the professor requires.
